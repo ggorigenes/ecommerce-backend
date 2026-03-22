@@ -7,7 +7,7 @@ const products = [
         discount: 25,
         rating: 4,
         category: "Clothing",
-        image: "http://localhost:5001/images/product1.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product1.webp"
     },  
     {
         id: 2,
@@ -17,7 +17,7 @@ const products = [
         discount: 20,
         rating: 5,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product2.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product2.webp"
     },
     {
         id: 3,
@@ -27,7 +27,7 @@ const products = [
         discount: 30,
         rating: 4.5,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product3.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product3.webp"
     },
     {
         id: 4,
@@ -37,7 +37,7 @@ const products = [
         discount: 25,
         rating: 4,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product4.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product4.webp"
     },
     {
         id: 5,
@@ -47,7 +47,7 @@ const products = [
         discount: 20,
         rating: 5,
         category: "Accessories",
-        image: "http://localhost:5001/images/product5.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product5.webp"
     },
     {
         id: 6,
@@ -57,7 +57,7 @@ const products = [
         discount: 30,
         rating: 4.5,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product6.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product6.webp"
     },
     {
         id: 7,
@@ -67,7 +67,7 @@ const products = [
         discount: 30,
         rating: 4.5,
         category: "Electronics", 
-        image: "http://localhost:5001/images/product7.png"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product7.png"
     },
     {
         id: 8,
@@ -77,7 +77,7 @@ const products = [
         discount: 25,
         rating: 4,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product8.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product8.webp"
     },
     {
         id: 9,
@@ -87,7 +87,7 @@ const products = [
         discount: 20,
         rating: 5,
         category: "Electronics",
-        image: "http://localhost:5001/images/product9.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product9.webp"
     },
     {
         id: 10,
@@ -97,7 +97,7 @@ const products = [
         discount: 25,
         rating: 4,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product10.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product10.webp"
     },
     {
         id: 11,
@@ -107,7 +107,7 @@ const products = [
         discount: 20,
         rating: 5,
         category: "Accessories",
-        image: "http://localhost:5001/images/product11.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product11.webp"
     },
     {
         id: 12,
@@ -117,16 +117,15 @@ const products = [
         discount: 10,
         rating: 4,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product12.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product12.webp"
     },
-    
-        {
+    {
         id: 13,
         name: "Far Eastern University | Gray Sweatshirt",
         price: 1750.00,
         rating: 4,
         category: "Clothing",
-        image: "http://localhost:5001/images/product13.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product13.webp"
     },  
     {
         id: 14,
@@ -136,7 +135,7 @@ const products = [
         discount: 20,
         rating: 5,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product14.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product14.webp"
     },
     {
         id: 15,
@@ -146,7 +145,7 @@ const products = [
         discount: 0,
         rating: 4.5,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product15.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product15.webp"
     },
     {
         id: 16,
@@ -156,7 +155,7 @@ const products = [
         discount: 20,
         rating: 4,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product16.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product16.webp"
     },
     {
         id: 17,
@@ -166,7 +165,7 @@ const products = [
         discount: 0,
         rating: 5,
         category: "Accessories",
-        image: "http://localhost:5001/images/product17.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product17.webp"
     },
     {
         id: 18,
@@ -176,7 +175,7 @@ const products = [
         discount: 0,
         rating: 4.5,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product18.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product18.webp"
     },
     {
         id: 19,
@@ -186,7 +185,7 @@ const products = [
         discount: 10,
         rating: 4,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product19.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product19.webp"
     },
     {
         id: 20,
@@ -196,7 +195,7 @@ const products = [
         discount: 40,
         rating: 3.5,
         category: "Clothing",
-        image: "http://localhost:5001/images/product20.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product20.webp"
     },
     {
         id: 21,
@@ -206,7 +205,7 @@ const products = [
         discount: 50,
         rating: 4,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product21.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product21.webp"
     },
     {
         id: 22,
@@ -216,7 +215,7 @@ const products = [
         discount: 0,
         rating: 5,
         category: "Clothing",
-        image: "http://localhost:5001/images/product22.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product22.webp"
     },
     {
         id: 23,
@@ -226,9 +225,9 @@ const products = [
         discount: 50,
         rating: 4,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product23.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product23.webp"
     },
-        {
+    {
         id: 24,
         name: "Far Eastern University | Retro V2 T-Shirt",
         oldPrice: 800.00,
@@ -236,7 +235,7 @@ const products = [
         discount: 0,
         rating: 4,
         category: "Clothing",
-        image: "http://localhost:5001/images/product24.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product24.webp"
     },  
     {
         id: 25,
@@ -246,7 +245,7 @@ const products = [
         discount: 0,
         rating: 5,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product25.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product25.webp"
     },
     {
         id: 26,
@@ -256,7 +255,7 @@ const products = [
         discount: 0,
         rating: 4.5,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product26.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product26.webp"
     },
     {
         id: 27,
@@ -266,7 +265,7 @@ const products = [
         discount: 20,
         rating: 4,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product27.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product27.webp"
     },
     {
         id: 28,
@@ -276,7 +275,7 @@ const products = [
         discount: 50,
         rating: 5,
         category: "Clothing",
-        image: "http://localhost:5001/images/product28.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product28.webp"
     },
     {
         id: 29,
@@ -286,7 +285,7 @@ const products = [
         discount: 0,
         rating: 4.5,
         category: "Accessories", 
-        image: "http://localhost:5001/images/product29.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product29.webp"
     },
     {
         id: 30,
@@ -296,7 +295,7 @@ const products = [
         discount: 0,
         rating: 4.5,
         category: "Clothing", 
-        image: "http://localhost:5001/images/product30.webp"
+        image: "https://ecommerce-backend-vie1.onrender.com/images/product30.webp"
     }
 ];
 
